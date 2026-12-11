@@ -16,11 +16,27 @@ html {
   scroll-behavior: smooth;
 }
 body {
+  isolation: isolate;
   margin: 0;
   background: radial-gradient(circle at 80% 8%,rgba(34,105,180,.17),transparent 28%),var(--bg);
   color: var(--text);
   font-family: Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   line-height: 1.65;
+}
+body > header,
+body > main,
+body > footer {
+  z-index: 1;
+}
+body > main,
+body > footer { position: relative; }
+.starfield {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
 }
 a {
   color: inherit;
@@ -101,10 +117,30 @@ img {
   margin: 16px 0;
 }
 .gradient-text {
-  background: linear-gradient(90deg,var(--cyan),#82aaff);
+  background: linear-gradient(90deg,#78baff,#edf4ff);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+.cinema-title .title-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.cinema-title .title-char {
+  display: inline-block;
+  color: #e7eaf0;
+  opacity: 0;
+  transition: opacity 35ms linear;
+}
+.cinema-title .gradient-text .title-char {
+  background: linear-gradient(90deg,#78baff,#edf4ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 16px rgba(120,186,255,.2);
+}
+.cinema-title .title-char.is-visible {
+  opacity: 1;
 }
 .lead {
   font-size: 1.12rem;
@@ -402,6 +438,15 @@ img {
     padding: 52px 0 24px;
   }
 }
+@media(prefers-reduced-motion:reduce) {
+  .cinema-title .title-char {
+    opacity: 1;
+    transition: none;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+}
 /* Finition visuelle */
 :root {
   --bg: #080c16;
@@ -475,7 +520,7 @@ body {
   font-size: 1.08rem;
 }
 .gradient-text {
-  background-image: linear-gradient(100deg,#70e1d0,#8db1ff 75%);
+  background-image: linear-gradient(90deg,#78baff,#edf4ff);
 }
 .btn {
   padding: 13px 20px;
@@ -798,6 +843,7 @@ body {
 body {
   font-size: 15px;
   line-height: 1.6;
+  background: radial-gradient(ellipse at 78% 5%,rgba(71,124,181,.15),transparent 32%),radial-gradient(ellipse at 0 55%,rgba(52,117,123,.07),transparent 30%),var(--bg);
 }
 .container {
   width: min(1060px,calc(100% - 48px));
