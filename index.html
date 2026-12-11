@@ -1,19 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Connexion - LearnCode</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body class="center-screen">
-  <div class="login-container">
-    <h3>Connexion</h3>
-    <input type="text" id="username" placeholder="Nom d'utilisateur" />
-    <input type="password" id="password" placeholder="Mot de passe" />
-    <button id="loginBtn" class="btn"> se connecter</button>
-    <p id="loginMessage"></p>
-  </div>
-  <script src="app.js"></script>
-</body>
+ <head>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Portfolio de Hasinavalona Judica&euml;l, d&eacute;veloppeur web junior en formation." name="description"/>
+  <title>
+   Accueil | Hasinavalona Judica&euml;l
+  </title>
+  <link href="assets/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="container nav">
+    <a class="brand" href="index.html">HASINA<span>.</span>DEV</a>
+    <button aria-expanded="false" aria-label="Ouvrir le menu" class="menu-toggle">
+     ☰
+    </button>
+    <nav class="nav-links">
+     <a class="active" href="index.html">
+      Accueil
+     </a>
+     <a class="" href="about.html">
+      &Agrave; propos
+     </a>
+     <a class="" href="skills.html">
+      Comp&eacute;tences
+     </a>
+     <a class="" href="projects.html">
+      Projets
+     </a>
+     <a class="" href="education.html">
+      Formation
+     </a>
+     <a class="" href="contact.html">
+      Contact
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <section class="container hero">
+    <div class="hero-copy">
+     <div class="eyebrow">
+      Portfolio personnel
+     </div>
+     <h1>
+      Bonjour, je suis
+      <br/>
+      <span class="gradient-text">
+       Hasinavalona Judica&euml;l
+      </span>
+     </h1>
+     <p class="lead">
+      Je d&eacute;couvre et construis le monde du d&eacute;veloppement web et de l'informatique. J'apprends en r&eacute;alisant des projets concrets et en am&eacute;liorant mes comp&eacute;tences &eacute;tape par &eacute;tape.
+     </p>
+     <div class="actions">
+      <a class="btn primary" href="projects.html">
+       D&eacute;couvrir mes projets&nbsp; &nearrow;
+      </a>
+      <a class="btn" href="contact.html">
+       Me contacter
+      </a>
+     </div>
+     <div class="pill-list">
+      <span class="pill">
+       HTML
+      </span>
+      <span class="pill">
+       CSS
+      </span>
+      <span class="pill">
+       JavaScript
+      </span>
+      <span class="pill">
+       C
+      </span>
+     </div>
+    </div>
+    <div class="hero-visual">
+     <div class="portrait-frame">
+      <div class="portrait-placeholder">
+       <img alt="Portrait de Hasinavalona Judica&euml;l" class="profile-photo" fetchpriority="high" src="assets/portrait.jpg"/>
+      </div>
+     </div>
+     <div class="float-tag">
+      En apprentissage &middot; D&eacute;veloppement web
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="section-head">
+      <div class="eyebrow">
+       Explorer
+      </div>
+      <h2>
+       Un peu plus sur mon parcours
+      </h2>
+      <p>
+       Retrouvez ici mes comp&eacute;tences, mes r&eacute;alisations et mon parcours d'apprentissage.
+      </p>
+     </div>
+     <div class="grid three">
+      <article class="card">
+       <div class="icon-box">
+        01
+       </div>
+       <h3>
+        &Agrave; propos
+       </h3>
+       <p>
+        D&eacute;couvrez mon profil, mes int&eacute;r&ecirc;ts et mes objectifs dans le domaine informatique.
+       </p>
+       <a class="project-links" href="about.html">
+        En savoir plus &rarr;
+       </a>
+      </article>
+      <article class="card">
+       <div class="icon-box">
+        02
+       </div>
+       <h3>
+        Comp&eacute;tences
+       </h3>
+       <p>
+        Les technologies que j'&eacute;tudie et que je pratique dans mes projets.
+       </p>
+       <a class="project-links" href="skills.html">
+        Voir mes comp&eacute;tences &rarr;
+       </a>
+      </article>
+      <article class="card">
+       <div class="icon-box">
+        03
+       </div>
+       <h3>
+        Projets
+       </h3>
+       <p>
+        Quelques r&eacute;alisations personnelles et exercices pratiques.
+       </p>
+       <a class="project-links" href="projects.html">
+        Voir mes projets &rarr;
+       </a>
+      </article>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <span>
+     &copy; 2026 Hasinavalona Judica&euml;l
+    </span>
+    <span>
+     Portfolio personnel &middot; Cr&eacute;&eacute; avec HTML, CSS et JavaScript
+    </span>
+   </div>
+  </footer>
+  <script src="assets/script.js">
+  </script>
+ </body>
 </html>
